@@ -1,0 +1,14 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/stats/xenodaemonae/0/production",
+      "inverse": false
+    },
+    {
+      "op": "add",
+      "path": "/stats/xenodaemonae/0/production/energywood",
+      "value": 800
+    }
+  ]
+]

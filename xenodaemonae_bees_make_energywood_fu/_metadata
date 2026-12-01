@@ -1,0 +1,12 @@
+{
+  "author" : "cwm",
+  "description" : "Xenodaemonae bees make Energy Wood.",
+  "friendlyName" : "[FU] Xenodaemonae bees make Energy Wood",
+  "name" : "xenodaemonae_bees_make_energywood_fu",
+  "includes" : ["FrackinUniverse"],
+  "priority" : 9999,
+  "link" : "",
+  "steamContentId" : "",
+  "tags" : "",
+  "version" : "1.0"
+}
