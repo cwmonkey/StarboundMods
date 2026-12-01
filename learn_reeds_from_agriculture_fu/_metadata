@@ -1,0 +1,12 @@
+{
+  "author" : "cwm",
+  "description" : "Allows you to learn the Reeds (seed) recipe from the FrackinUniverse Argriculture research tree.",
+  "friendlyName" : "[FU] Learn Reeds From Agriculture Research",
+  "name" : "learn_reeds_from_agriculture_fu",
+  "includes" : ["FrackinUniverse"],
+  "priority" : 9999,
+  "link" : "",
+  "steamContentId" : "",
+  "tags" : "",
+  "version" : "1.0"
+}
