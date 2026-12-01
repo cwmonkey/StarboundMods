@@ -1,5 +1,7 @@
 ## One-World Challenge (OWC) Mods (Starbound/Frackin Univers Mod Collection)
 
+This started with me switching the starter planet and seeing how far I could get in FrackinUniverse's research tree, then making mods that unblocked progress without making it too easy. I also made end-game materials required to leave the first planet/system, and plan to add more challenge in the future.
+
 ### Completed/In Progress Mods
 
 * **avikan_bones_extract_to_lower_tier_fu** - Allows for low level Avikan progression on high level planets
