@@ -8,8 +8,8 @@
   "description" : "^orange;Set Bonuses^reset;:
 ^yellow;^reset; +^green;15^reset;m Oxygen
 ^yellow;^reset; +^green;80^reset;% Mental Resistance
-^yellow;^reset; ^cyan;Immune^reset;: Acid, Electric Storms, Gas, Proto-Poison, Cosmic (Aether), Extreme Heat/Cold/Radiation/Pressure",
-  "shortdescription" : "Protectorate Survival Leg Armour",
+^yellow;^reset; ^cyan;Immune^reset;: Most deadly environmental effects",
+  "shortdescription" : "Prototype Protectorate Survival Leg Armour",
   "tooltipKind" : "armor",
 
   "maleFrames" : "pants.png",
