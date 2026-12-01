@@ -1,0 +1,12 @@
+{
+  "author" : "cwm",
+  "description" : "Automatically choose Rusty BYOS Ship when starting a new game",
+  "friendlyName" : "[FU] Choose Rusty BYOS Ship",
+  "name" : "choose_rusty_byos_ship_fu",
+  "includes" : ["FrackinUniverse"],
+  "priority" : 9999,
+  "link" : "",
+  "steamContentId" : "",
+  "tags" : "",
+  "version" : "1.0"
+}

@@ -1,0 +1,7 @@
+[
+  {
+    "op": "add",
+    "path": "/genericScriptContexts/choose_rusty_byos_ship_fu_check",
+    "value": "/scripts/choose_rusty_byos_ship_fu_check.lua"
+  }
+]

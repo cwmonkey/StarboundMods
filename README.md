@@ -31,6 +31,10 @@ My arbitrary mods for StarBound
 * Possibly a way to get to the Outpost
 * Add a way to unlock all quests on pad
 
+## OWC Walkthrough
+
+See [Walkthrough.md](Walkthrough.md)
+
 ## Misc Mods:
 
 * **light_and_animation_switches_for_objects_fu** - Turn animations on various crafting stations on/off via input nodes. WIP
