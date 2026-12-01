@@ -1,0 +1,11 @@
+{
+  "author" : "cwm",
+  "description" : "Changes starter planet size to huge.",
+  "friendlyName" : "Change Starter Planet Size: [FU] Huge",
+  "includes" : [],
+  "name" : "change_starter_planet_size_fu_huge",
+  "link" : "",
+  "steamContentId" : "",
+  "tags" : "",
+  "version" : "1.0"
+}

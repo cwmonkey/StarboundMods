@@ -1,0 +1,14 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/findStarterWorldParameters/starterWorld/terrestrialBiome",
+      "inverse": false
+    },
+    {
+      "op": "replace",
+      "path": "/findStarterWorldParameters/starterWorld/terrestrialSize",
+      "value": "large"
+    }
+  ]
+]
